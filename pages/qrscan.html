@@ -12,6 +12,7 @@
         <button class="close-btn" onclick="toggleMenu()">×</button>
         <a href="student-dashboard.html">🏠 Dashboard</a>
         <a href="qrscan.html">📷 Scan QR</a>
+        <a href="student-profile.html">👤 My Profile</a>
         <a href="student-login.html" style="margin-top: 20px; color: #ff6b6b;">🚪 Logout</a>
     </nav>
     <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
@@ -39,6 +40,8 @@
     </main>
     <script>
         function toggleMenu() {
+            document.getElementById('sidebar').classList.toggle('open');
+            document.getElementById('overlay').classList.toggle('active');
         }
         const video = document.getElementById('camera-stream');
         const canvasElement = document.getElementById('qr-canvas');
