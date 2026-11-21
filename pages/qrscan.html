@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Scan QR - Mess Card</title>
     <link rel="stylesheet" href="../css/style.css">
     <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
@@ -29,7 +30,7 @@
     <main class="content">
         <h2 class="section-title">Scan Counter QR</h2>
         <p class="section-subtitle">Center the mess counter's QR code inside the frame.</p>
-        <div style="width: 50%; height: 300px; background: #1a1a1a; border-radius: 8px; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
+        <div style="width: 100%; height: 300px; background: #1a1a1a; border-radius: 8px; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
             <video id="camera-stream" autoplay playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
             <canvas id="qr-canvas" hidden></canvas>
             <span id="camera-error" style="color: #ff6b6b; position: absolute; display: none; padding: 10px;">Camera access denied.</span>
