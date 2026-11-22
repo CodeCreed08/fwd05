@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Staff Counter - Mess Card</title>
     <link rel="stylesheet" href="../css/style.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -33,16 +34,7 @@
             </form>
         </section>
     </main>
-    <script>
-        function generateQR() {
-            const today = new Date().toISOString().slice(0, 10);
-            const qrString = "SAU_MESS_" + today;
-            const container = document.getElementById("qrcode");
-            container.innerHTML = "";
-            new QRCode(container, { text: qrString, width: 200, height: 200 });
-            document.getElementById("qr-text").innerText = "Data: " + qrString;
-        }
-        window.onload = generateQR;
-    </script>
+
+    <script src="../js/app.js"></script>
 </body>
 </html>

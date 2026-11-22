@@ -29,11 +29,11 @@
     </header>
     <main class="content">
         <section class="auth-container" style="text-align: center;">
-            <div style="width: 120px; height: 120px; background-color: #dbeafe; color: #2563eb; font-size: 3rem; font-weight: 800; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin: 0 auto 20px; border: 4px solid #bfdbfe;">
+            <div id="profileAvatar" style="width: 120px; height: 120px; background-color: #dbeafe; color: #2563eb; font-size: 3rem; font-weight: 800; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin: 0 auto 20px; border: 4px solid #bfdbfe;">
                 DM
             </div>
-            <h2 class="section-title" style="margin-bottom: 5px;">Daksh Mohan</h2>
-            <p class="section-subtitle" style="margin-bottom: 25px;">SAU/2026/BTECH/01</p>
+            <h2 class="section-title" id="profileName" style="margin-bottom: 5px;">Daksh Mohan</h2>
+            <p class="section-subtitle" id="profileId" style="margin-bottom: 25px;">SAU/2026/BTECH/01</p>
             <div style="text-align: left; background: #f8fafc; padding: 25px; border-radius: 12px; border: 1px solid #e2e8f0; margin-bottom: 20px;">
                 <p style="margin-bottom: 12px; font-size: 1.05rem;">
                     <strong><span style="color: #64748b;">Course:</span></strong><br>
@@ -49,17 +49,13 @@
                 </p>
                 <p style="margin-bottom: 0; font-size: 1.05rem;">
                     <strong><span style="color: #64748b;">Category:</span></strong><br>
-                    Hostler
+                    <span id="profileCategory">Hostler</span>
                 </p>
             </div>
             <button class="btn secondary">Request Details Update</button>
         </section>
     </main>
-    <script>
-        function toggleMenu() {
-            document.getElementById('sidebar').classList.toggle('open');
-            document.getElementById('overlay').classList.toggle('active');
-        }
-    </script>
+
+    <script src="../js/app.js"></script>
 </body>
 </html>
